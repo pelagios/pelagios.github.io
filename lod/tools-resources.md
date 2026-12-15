@@ -131,6 +131,20 @@ The tools and resources listed here represent the core components used across ma
 </div> 
 
 
+<h2>Data standards and tools</h2>
+
+<div class="imgtxt">
+  <div class="imgtxt-txt">
+    <h3><a href="https://plato.pelagios.org/">PLATO</a></h3>
+    <p>
+    PLATO (Place Attestation Ontology) is a shared way to record what sources say about places: names, locations, dates, types and relations, each kept with its source and open to disagreement. PLATO can be written as spreadsheets, JSON or linked data, and the guide includes worked examples. The <a href="https://plato.pelagios.org/tools/">PLATO Tools</a> run in the browser. They bring in spreadsheets, TEI and other sources, match places against gazetteers such as WHG and Pleiades, and publish the result for others to reuse.</p>
+  </div>
+  <div class="imgtxt-img">
+    <img src="{{ '/assets/images/plato.png' | relative_url }}" alt="The PLATO logo: a blue map pin with an eye-charm in its head">
+  </div>
+</div>
+
+
 <h2>How these tools work together</h2>
 
 <p>
@@ -141,7 +155,7 @@ Most Pelagios projects combine several of these components:
   <li>Annotate texts or images in Recogito Studio</li>
   <li>Link annotations to WHG, PeriodO, Pleiades, or other gazetteers</li>
   <li>Explore or map the results using Peripleo</li>
-  <li>Publish data using lightweight shared standards</li>
+  <li>Publish data using lightweight shared standards, such as PLATO</li>
 </ul>
 
 <p>
